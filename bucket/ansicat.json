@@ -1,14 +1,14 @@
 {
-    "version": "0.4.5",
+    "version": "0.4.6",
     "description": "Read-only viewer for text art, Markdown, code and patches",
     "homepage": "https://ansi.cat/",
     "license": "MIT|Apache-2.0",
     "notes": "ansi.cat is the default app for text art and PETSCII files, unless you selected a different app in the settings of Windows.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/doom-fish/ansicat-releases/releases/download/v0.4.5/ansi.cat-0.4.5-windows-x64.zip",
-            "hash": "33c83f2ec49e7aef144cc431120818d4efc9a8a95d534b5cd46fa03f58511ae3",
-            "extract_dir": "ansi.cat-0.4.5-windows-x64"
+            "url": "https://github.com/doom-fish/ansicat-releases/releases/download/v0.4.6/ansi.cat-0.4.6-windows-x64.zip",
+            "hash": "2f5598b843a51c2090299ec532e838a84464f5bf58963c0085d32d9d4177368e",
+            "extract_dir": "ansi.cat-0.4.6-windows-x64"
         }
     },
     "bin": "ansicat.exe",
