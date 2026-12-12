@@ -46,13 +46,13 @@ Use `aarch64` or `arm64` for 64-bit ARM systems.
 
 | Architecture | Archive | Debian and Ubuntu | AppImage |
 | --- | --- | --- | --- |
-| x86_64 | `ansi.cat-0.4.6-linux-x86_64.tar.gz` | `ansi.cat_0.4.6_amd64.deb` | `ansi.cat-0.4.6-linux-x86_64.AppImage` |
-| aarch64 | `ansi.cat-0.4.6-linux-aarch64.tar.gz` | `ansi.cat_0.4.6_arm64.deb` | `ansi.cat-0.4.6-linux-aarch64.AppImage` |
+| x86_64 | `ansi.cat-0.4.7-linux-x86_64.tar.gz` | `ansi.cat_0.4.7_amd64.deb` | `ansi.cat-0.4.7-linux-x86_64.AppImage` |
+| aarch64 | `ansi.cat-0.4.7-linux-aarch64.tar.gz` | `ansi.cat_0.4.7_arm64.deb` | `ansi.cat-0.4.7-linux-aarch64.AppImage` |
 
 On Debian 11 or later and Ubuntu 24.04, install the deb file:
 
 ```sh
-sudo apt install ./ansi.cat_0.4.6_amd64.deb
+sudo apt install ./ansi.cat_0.4.7_amd64.deb
 ```
 
 The package installs the desktop entry, file types, icons and `ansicat` command.
@@ -61,16 +61,16 @@ To remove it, run `sudo apt remove ansi.cat`.
 For a portable copy, extract the tar.gz file:
 
 ```sh
-tar -xzf ansi.cat-0.4.6-linux-x86_64.tar.gz
-cd ansi.cat-0.4.6-linux-x86_64
+tar -xzf ansi.cat-0.4.7-linux-x86_64.tar.gz
+cd ansi.cat-0.4.7-linux-x86_64
 ./ansi.cat --register
 ```
 
 For AppImage, make the file executable:
 
 ```sh
-chmod +x ansi.cat-0.4.6-linux-x86_64.AppImage
-./ansi.cat-0.4.6-linux-x86_64.AppImage --register
+chmod +x ansi.cat-0.4.7-linux-x86_64.AppImage
+./ansi.cat-0.4.7-linux-x86_64.AppImage --register
 ```
 
 The portable formats need the same system libraries as the deb file.
@@ -96,15 +96,6 @@ brew install --cask doom-fish/ansicat/ansicat
 Homebrew moves the AppImage to `~/Applications` and adds ansi.cat to the applications menu.
 It also installs the `ansicat` command, which does not need FUSE.
 If you registered a different copy of ansi.cat, run `--unregister` with that copy first.
-
-## Updates
-
-To update a Homebrew installation from the `doom-fish/ansicat` tap,
-run `brew upgrade --cask ansicat`. On Windows, run `scoop update ansicat` for Scoop or `choco upgrade ansicat` for
-Chocolatey.
-
-On any platform, download the new version from the [releases page](https://github.com/doom-fish/ansicat-releases/releases).
-On Linux, select the AppImage or package for your architecture.
 
 ## Licence
 
