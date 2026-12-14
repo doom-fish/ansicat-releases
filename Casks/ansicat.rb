@@ -3,11 +3,11 @@ cask "ansicat" do
   os macos: "macos", linux: "linux-#{arch}"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "0.4.7"
-  sha256 arm:          "e1ba2df55e9ef756117e82cd05f825c1d75945f8442e5d2adabc51bc4fad1f25",
-         intel:        "e1ba2df55e9ef756117e82cd05f825c1d75945f8442e5d2adabc51bc4fad1f25",
-         arm64_linux:  "d5e2df23fb97905c429c2e7acd0ba8a18d57388e09419cdab37465c983338a9e",
-         x86_64_linux: "b9d015a01a2bc70d4619fe137a71573f1ecd6bf1fc41629985cbe3724b7aa4ba"
+  version "0.4.8"
+  sha256 arm:          "2d5b05b0826db16159ba469b6319d09a45df8cb464177f079d91e1c145ff3dab",
+         intel:        "2d5b05b0826db16159ba469b6319d09a45df8cb464177f079d91e1c145ff3dab",
+         arm64_linux:  "e81f56e6653ac6ecd7a840ed1bbcd463f4d5729022d51354f5fcf0f011ed31b0",
+         x86_64_linux: "9b7fe25e27848af521d15062f4cdb5e6372ce238ed67a7bee624fc06f964a782"
 
   on_macos do
     depends_on macos: :monterey
